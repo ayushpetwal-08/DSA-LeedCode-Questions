@@ -13,7 +13,8 @@ public:
     ListNode* removeNthFromEnd(ListNode* head, int n) {
         if(head == NULL || head->next == NULL){
             head = NULL;
-            return head;
+            delete head;
+            return NULL;
         }
         ListNode* temp = head;
         int cnt = 0;
